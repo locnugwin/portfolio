@@ -7,6 +7,12 @@ export type Project = {
 
 export const projects: Project[] = [
     {
+        name: 'Tablytics',
+        githubUrl: 'https://github.com/locnugwin/tablytics-extension',
+        dates: 'November 2026',
+        description: 'Tablytics is a browser extension to examine how many rounds a judge has judged on Tabroom, a speech and debate tournament management system, alongside their affirmative/negative voting percentages.'
+    },
+    {
         name: 'Ari',
         githubUrl: 'https://github.com/anton-3/ari',
         dates: 'October 2026',
