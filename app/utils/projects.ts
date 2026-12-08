@@ -7,6 +7,12 @@ export type Project = {
 
 export const projects: Project[] = [
     {
+        name: 'Lockstep',
+        githubUrl: 'https://github.com/locnugwin/lockstep',
+        dates: 'December 2026',
+        description: 'Lockstep is an app that helps people learning to walk on a prosthetic practice at home between clinic visits. It uses computer vision, 3D simulations, and a coaching assistant named Sockie to give the same gait coaching a physical therapist provides in person. Lockstep won best overall hack at Hack K-State 2026 and received the Best Use of ElevenLabs.'
+    },
+    {
         name: 'Tablytics',
         githubUrl: 'https://github.com/locnugwin/tablytics-extension',
         dates: 'November 2026',
